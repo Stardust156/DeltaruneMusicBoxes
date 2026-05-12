@@ -4,9 +4,9 @@ namespace DeltaruneMusicBoxes
 {
 	// This is a partial class, meaning some of its parts were split into other files. See ExampleMod.*.cs for other portions.
 	// The class is partial to organize similar code together to clarify what is related.
-	public partial class ExampleMod : Mod
+	public partial class DeltaruneMusicBoxes : Mod
 	{
-		public const string AssetPath = $"{nameof(ExampleMod)}/Assets/";
+		public const string AssetPath = $"{nameof(DeltaruneMusicBoxes)}/Assets/";
 
 		public override void Load() {
 			// The Load() method can be used for loading content and assets, but for organization reasons it is recommended that you instead use ModSystem/ModType/ILoadable Load() hooks.

@@ -1,1 +1,6 @@
+v1.1
++ Add castle funk music box
+~ Resprites of existing music boxes
+~ refactoring file names
+
 Released

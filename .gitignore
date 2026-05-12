@@ -1,4 +1,7 @@
 bin
 obj
 Old
+.vs
+.git
 *~
+*.kra

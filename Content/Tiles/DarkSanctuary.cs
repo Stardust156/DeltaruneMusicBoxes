@@ -33,7 +33,7 @@ namespace DeltaruneMusicBoxes.Content.Tiles
 			Player player = Main.LocalPlayer;
 			player.noThrow = 2;
 			player.cursorItemIconEnabled = true;
-			player.cursorItemIconID = ModContent.ItemType<MyCastleTown>();
+			player.cursorItemIconID = ModContent.ItemType<DarkSanctuary>();
 		}
 
 		public override bool HasSmartInteract(int i, int j, SmartInteractScanSettings settings) {

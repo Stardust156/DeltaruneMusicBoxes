@@ -1650,6 +1650,16 @@ Mods: {
 				// DisplayName: Sanctuary One
 				// Tooltip: ""
 			}
+
+			CastleFunk: {
+				// DisplayName: Castle Funk
+				// Tooltip: ""
+			}
+
+			DarkSanctuary: {
+				// DisplayName: Dark Sanctuary
+				// Tooltip: ""
+			}
 		}
 	}
 }

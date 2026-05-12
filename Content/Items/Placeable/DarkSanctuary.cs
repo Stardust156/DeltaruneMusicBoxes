@@ -16,11 +16,11 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 			//   When an item with the given item type is equipped, it will play the music that has musicSlot as its ID.
 			//   When a tile with the given type and Y-frame is nearby, if its X-frame is >= 36, it will play the music that has musicSlot as its ID.
 			// When getting the music slot, you should not add the file extensions!
-			MusicLoader.AddMusicBox(Mod, MusicLoader.GetMusicSlot(Mod, "Assets/Music/DarkSanctuary"), ModContent.ItemType<DarkSanctuary>(), ModContent.TileType<MyCastleTownTile>());
+			MusicLoader.AddMusicBox(Mod, MusicLoader.GetMusicSlot(Mod, "Assets/Music/DarkSanctuary"), ModContent.ItemType<DarkSanctuary>(), ModContent.TileType<DarkSanctuaryTile>());
 		}
 
 		public override void SetDefaults() {
-			Item.DefaultToMusicBox(ModContent.TileType<MyCastleTownTile>(), 0);
+			Item.DefaultToMusicBox(ModContent.TileType<DarkSanctuaryTile>(), 0);
 		}
 				public override void AddRecipes() 
 		{
