@@ -1,0 +1,7 @@
+author = pwneroftheyear
+displayName = Deltarune Music Boxes
+hideCode = false
+hideResources = false
+includeSource = true
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, Old\*
+version = 1.0
