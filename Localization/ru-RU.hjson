@@ -1660,6 +1660,56 @@ Mods: {
 				// DisplayName: Dark Sanctuary
 				// Tooltip: ""
 			}
+
+			TVWorld: {
+				// Tooltip: ""
+				// DisplayName: TV World
+			}
+
+			YouCanAlwaysComeHome: {
+				// Tooltip: ""
+				// DisplayName: You Can Always Come Home
+			}
+
+			BeforeTheStory: {
+				// Tooltip: ""
+				// DisplayName: Before The Story
+			}
+
+			Lantern: {
+				// Tooltip: ""
+				// DisplayName: Lantern
+			}
+
+			QuietAutumn: {
+				// DisplayName: Quiet Autumn
+				// Tooltip: ""
+			}
+
+			AnotherDayInHometown: {
+				// DisplayName: Another Day In Hometown
+				// Tooltip: ""
+			}
+
+			ATownCalledHometown: {
+				// DisplayName: A Town Called Hometown
+				// Tooltip: ""
+			}
+
+			Dialtone: {
+				// DisplayName: Dialtone
+				// Tooltip: ""
+			}
+
+			GirlNextDoor: {
+				// DisplayName: Girl Next Door
+				// Tooltip: ""
+			}
+
+			GlowingSnow: {
+				// DisplayName: Glowing Snow
+				// Tooltip: ""
+			}
 		}
 	}
 }

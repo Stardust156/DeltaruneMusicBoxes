@@ -1,5 +1,28 @@
+v1.4
+~ Added "Before The Story" to the description (forgot to list it in last update)
++ Add World Revolving
++ Add BIG SHOT
++ Add Black Knife
++ Add Hammer Of Justice
++ Add Field of Hopes and Dreams
++ Add Garden of Hopes and Dreams
+
+v1.3
++ Add Another Day in Hometown
++ Add Dialtone
++ Add A Town Called Hometown
++ Glowing Snow
++ Add Girl Next Door
++ Add Quiet Autumn
++ Add Lantern
+
+v1.2
++ Add TV World music box
++ Add You Can Always Come Home
+~ Darkened My Castle Town dark part to be more in line with similar box colors
+
 v1.1
-+ Add castle funk music box
++ Add Castle Funk music box
 ~ Resprites of existing music boxes
 ~ refactoring file names
 
