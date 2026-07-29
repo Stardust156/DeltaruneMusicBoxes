@@ -25,10 +25,14 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 				public override void AddRecipes() 
 		{
 			Recipe recipe = CreateRecipe();
-			recipe.AddIngredient(ItemID.Diamond);
+			
 			recipe.AddIngredient(ItemID.BlackDye);
-			if(ModLoader){}
-			else recipe.AddIngredient(ItemID.Diamond);
+			if (ModLoader.TryGetMod("MagicStorage", out Mod magicStorage) && magicStorage.TryFind("ShadowDiamond", out ModItem shadowDiamond)) { 
+				recipe.AddIngredient(shadowDiamond);
+				recipe.AddIngredient(ItemID.Diamond);
+			} else {
+				recipe.AddIngredient(ItemID.Diamond, 2);
+			}
 			recipe.AddTile(TileID.Anvils);
 			recipe.Register();
 		}
