@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 
 namespace DeltaruneMusicBoxes.Content.Items.Placeable
 {
-	public class AnotherDayInHometown : ModItem
+	public class HammerOfJustice : ModItem
 	{
 		public override void SetStaticDefaults() {
 			ItemID.Sets.CanGetPrefixes[Type] = false; // music boxes can't get prefixes in vanilla
@@ -16,11 +16,11 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 			//   When an item with the given item type is equipped, it will play the music that has musicSlot as its ID.
 			//   When a tile with the given type and Y-frame is nearby, if its X-frame is >= 36, it will play the music that has musicSlot as its ID.
 			// When getting the music slot, you should not add the file extensions!
-			MusicLoader.AddMusicBox(Mod, MusicLoader.GetMusicSlot(Mod, "Assets/Music/AnotherDayInHometown"), ModContent.ItemType<AnotherDayInHometown>(), ModContent.TileType<AnotherDayInHometownTile>());
+			MusicLoader.AddMusicBox(Mod, MusicLoader.GetMusicSlot(Mod, "Assets/Music/HammerOfJustice"), ModContent.ItemType<HammerOfJustice>(), ModContent.TileType<HammerOfJusticeTile>());
 		}
 
 		public override void SetDefaults() {
-			Item.DefaultToMusicBox(ModContent.TileType<AnotherDayInHometownTile>(), 0);
+			Item.DefaultToMusicBox(ModContent.TileType<HammerOfJusticeTile>(), 0);
 		}
 				public override void AddRecipes() 
 		{
