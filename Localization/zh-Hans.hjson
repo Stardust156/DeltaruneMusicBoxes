@@ -1710,6 +1710,36 @@ Mods: {
 				// DisplayName: Glowing Snow
 				// Tooltip: ""
 			}
+
+			BigShot: {
+				// DisplayName: Big Shot
+				// Tooltip: ""
+			}
+
+			BlackKnife: {
+				// DisplayName: Black Knife
+				// Tooltip: ""
+			}
+
+			FieldOfHopesAndDreams: {
+				// DisplayName: Field Of Hopes And Dreams
+				// Tooltip: ""
+			}
+
+			GardenOfHopesAndDreams: {
+				// DisplayName: Garden Of Hopes And Dreams
+				// Tooltip: ""
+			}
+
+			HammerOfJustice: {
+				// DisplayName: Hammer Of Justice
+				// Tooltip: ""
+			}
+
+			TheWorldRevolving: {
+				// DisplayName: The World Revolving
+				// Tooltip: ""
+			}
 		}
 	}
 }
