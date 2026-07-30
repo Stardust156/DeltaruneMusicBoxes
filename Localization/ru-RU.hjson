@@ -1673,7 +1673,7 @@ Mods: {
 
 			BeforeTheStory: {
 				// Tooltip: ""
-				// DisplayName: Before The Story
+				// DisplayName: Before the Story
 			}
 
 			Lantern: {
@@ -1712,7 +1712,7 @@ Mods: {
 			}
 
 			BigShot: {
-				// DisplayName: Big Shot
+				// DisplayName: BIG SHOT
 				// Tooltip: ""
 			}
 
@@ -1722,17 +1722,17 @@ Mods: {
 			}
 
 			FieldOfHopesAndDreams: {
-				// DisplayName: Field Of Hopes And Dreams
+				// DisplayName: Field af Hopes and Dreams
 				// Tooltip: ""
 			}
 
 			GardenOfHopesAndDreams: {
-				// DisplayName: Garden Of Hopes And Dreams
+				// DisplayName: Garden of Hopes and Dreams
 				// Tooltip: ""
 			}
 
 			HammerOfJustice: {
-				// DisplayName: Hammer Of Justice
+				// DisplayName: Hammer of Justice
 				// Tooltip: ""
 			}
 
