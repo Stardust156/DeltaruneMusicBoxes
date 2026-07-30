@@ -1,3 +1,6 @@
+v1.4.1
+~ Refactor item declarations to make future additions easier
+
 v1.4
 ~ Added "Before The Story" to the description (forgot to list it in last update)
 + Add World Revolving
