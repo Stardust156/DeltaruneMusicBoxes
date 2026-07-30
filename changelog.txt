@@ -3,9 +3,10 @@ v1.4
 + Add World Revolving
 + Add BIG SHOT
 + Add Black Knife
-+ Add Hammer Of Justice
++ Add Hammer of Justice
 + Add Field of Hopes and Dreams
 + Add Garden of Hopes and Dreams
++ Add special recipe for black knife if using magic storage
 
 v1.3
 + Add Another Day in Hometown
