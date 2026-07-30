@@ -11,7 +11,7 @@ namespace DeltaruneMusicBoxes
 		public int ItemID = itemID;
 		public int Amount = amount;
 	}
-	public class MusicBoxItemBase<Item, Tile> : ModItem where Item : ModItem where Tile : ModTile
+	public abstract class MusicBoxItemBase<Item, Tile> : ModItem where Item : ModItem where Tile : ModTile
 	{
 		public readonly string MusicPath;
 		public readonly int CraftingItemID;
