@@ -22,4 +22,4 @@ Current Songs
 
 Create an issue or add a comment at the steam workshop for any songs you want added.
 
-Mod Page: [Steam Workshop](https://steamcommunity.com/profiles/76561198388853837/myworkshopfiles/?appid=1281930)
+Mod Page: [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3720829231)
