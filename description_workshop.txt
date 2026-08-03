@@ -23,3 +23,6 @@ Currently there's
 - Field of Hopes and Dreams
 
 `Comment what other songs I should add and i'll work my way through them as they come`
+
+
+Mod Source: [github](https://github.com/Stardust156/DeltaruneMusicBoxes)
