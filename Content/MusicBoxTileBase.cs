@@ -20,7 +20,7 @@ namespace DeltaruneMusicBoxes
 		/// Override the location TMod looks for the textures
 		/// </summary>
 		public override string Texture => $"{Mod.Name}/Assets/Tile/{Name}";
-		public override string HighlightTexture => $"{Mod.Name}/Assets/Tile/Highlight/{Name}_Highlight";
+		public override string HighlightTexture => $"{Mod.Name}/Assets/Tile/Template/Template";
 
 		public override void SetStaticDefaults() {
 			Main.tileFrameImportant[Type] = true;
