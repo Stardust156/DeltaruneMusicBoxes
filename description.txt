@@ -1,1 +1,26 @@
-description_workshop.txt
+﻿A Mod I made because I was upset that there weren't any deltarune music box mods
+
+Currently there's
+-----------------
+- Dark Sanctuary
+- My Castle Town
+- Castle Funk
+- TV World
+- You Can Always Come Home
+- Another Day in Hometown
+- Dialtone
+- A Town Called Hometown
+- Glowing Snow
+- Girl Next Door
+- Quiet Autumn
+- Lantern
+- Before The Story
+- World Revolving
+- BIG SHOT
+- Black Knife
+- Hammer of Justice
+- Garden of Hopes and Dreams
+- Field of Hopes and Dreams
+
+
+Comment on the workshop or add an issue in github for new song requests
