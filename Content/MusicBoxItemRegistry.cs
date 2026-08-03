@@ -39,10 +39,11 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 	public class GlowingSnow() : MusicBoxItemBase<GlowingSnow, GlowingSnowTile>(ItemID.Wire, ItemID.SnowBlock);
 	public class QuietAutumn() : MusicBoxItemBase<QuietAutumn, QuietAutumnTile>(ItemID.MonsterLasagna, ItemID.Acorn);
 	public class TVWorld() : MusicBoxItemBase<TVWorld, TVWorldTile>(ItemID.Wire, ItemID.GoldOre);
-	
-	
 
-	public class BlackKnife() : MusicBoxItemBase<BlackKnife, BlackKnifeTile>([]) {
+
+
+	public class BlackKnife() : MusicBoxItemBase<BlackKnife, BlackKnifeTile>([])
+	{
 
 		/// <summary>
 		/// Black knife uses a conditional recipe based on whether or not MagicStorage is active
@@ -51,13 +52,11 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 			Recipe recipe = CreateRecipe();
 
 			if (ModLoader.TryGetMod("MagicStorage", out Mod magicStorage)
-				&& magicStorage.TryFind("ShadowDiamond", out ModItem shadowDiamond))
-			{
+				&& magicStorage.TryFind("ShadowDiamond", out ModItem shadowDiamond)) {
 				recipe.AddIngredient(shadowDiamond);
 				recipe.AddIngredient(ItemID.Diamond);
 			}
-			else
-			{
+			else {
 				recipe.AddIngredient(ItemID.Diamond, 2);
 			}
 
@@ -66,28 +65,22 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 			recipe.Register();
 		}
 	}
-		public class TGD() : MusicBoxItemBase<TGD, TGDTile>([]) {
+	public class TGD() : MusicBoxItemBase<TGD, TGDTile>([])
+	{
 
 		/// <summary>
 		/// TGD uses a conditional recipe based on whether or not Thorium and Calamity are active
 		/// </summary>
 		public override void AddRecipes() {
-			Recipe recipe = CreateRecipe();
-
-			if (ModLoader.TryGetMod("Calamity", out Mod calamity)
-				&& calamity.TryFind("SomaPrime", out ModItem somaPrime))
-			{
+			if (ModLoader.TryGetMod("CalamityMod", out Mod calamity) && ModLoader.TryGetMod("ThoriumMod", out Mod thorium)
+				&& calamity.TryFind("SomaPrime", out ModItem somaPrime) && thorium.TryFind("DivineLotus", out ModItem divineLotus)) {
+				Recipe recipe = CreateRecipe();
 				recipe.AddIngredient(somaPrime);
-			}
-			if (ModLoader.TryGetMod("Thorium", out Mod thorium)
-				&& thorium.TryFind("DivineLotus", out ModItem divineLotus))
-			{
 				recipe.AddIngredient(divineLotus);
+				recipe.AddIngredient(ItemID.MusicBox);
+				recipe.AddTile(CraftingItemID);
+				recipe.Register();
 			}
-
-			recipe.AddIngredient(ItemID.MusicBox);
-			recipe.AddTile(CraftingItemID);
-			recipe.Register();
 		}
 	}
 }
