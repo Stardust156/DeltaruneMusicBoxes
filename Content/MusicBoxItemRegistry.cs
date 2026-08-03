@@ -39,6 +39,8 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 	public class GlowingSnow() : MusicBoxItemBase<GlowingSnow, GlowingSnowTile>(ItemID.Wire, ItemID.SnowBlock);
 	public class QuietAutumn() : MusicBoxItemBase<QuietAutumn, QuietAutumnTile>(ItemID.MonsterLasagna, ItemID.Acorn);
 	public class TVWorld() : MusicBoxItemBase<TVWorld, TVWorldTile>(ItemID.Wire, ItemID.GoldOre);
+	
+	
 
 	public class BlackKnife() : MusicBoxItemBase<BlackKnife, BlackKnifeTile>([]) {
 
@@ -60,6 +62,30 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 			}
 
 			recipe.AddIngredient(ItemID.BlackDye);
+			recipe.AddTile(CraftingItemID);
+			recipe.Register();
+		}
+	}
+		public class TGD() : MusicBoxItemBase<TGD, TGDTile>([]) {
+
+		/// <summary>
+		/// TGD uses a conditional recipe based on whether or not Thorium and Calamity are active
+		/// </summary>
+		public override void AddRecipes() {
+			Recipe recipe = CreateRecipe();
+
+			if (ModLoader.TryGetMod("Calamity", out Mod calamity)
+				&& calamity.TryFind("SomaPrime", out ModItem somaPrime))
+			{
+				recipe.AddIngredient(somaPrime);
+			}
+			if (ModLoader.TryGetMod("Thorium", out Mod thorium)
+				&& thorium.TryFind("DivineLotus", out ModItem divineLotus))
+			{
+				recipe.AddIngredient(divineLotus);
+			}
+
+			recipe.AddIngredient(ItemID.MusicBox);
 			recipe.AddTile(CraftingItemID);
 			recipe.Register();
 		}
