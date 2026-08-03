@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using Microsoft.Xna.Framework;
+using System.Collections.Generic;
 using System.Linq;
 using Terraria;
 using Terraria.ID;
@@ -34,6 +35,14 @@ namespace DeltaruneMusicBoxes
 		/// Override the location TMod looks for the texture
 		/// </summary>
 		public override string Texture => $"{Mod.Name}/Assets/Items/{Name}";
+
+		private static Color tooltipColor = Color.DarkGray;
+		public override void ModifyTooltips(List<TooltipLine> tooltips) {
+			base.ModifyTooltips(tooltips);
+
+			foreach(TooltipLine tooltip in tooltips) 
+				if(tooltip.Name.StartsWith("Tooltip")) tooltip.OverrideColor = tooltipColor;
+		}
 
 		public override void SetStaticDefaults() {
 			ItemID.Sets.CanGetPrefixes[Type] = false; // music boxes can't get prefixes in vanilla

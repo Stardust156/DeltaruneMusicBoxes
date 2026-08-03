@@ -30,7 +30,11 @@ Mods: {
 			}
 
 			TVWorld: {
-				Tooltip: ""
+				Tooltip:
+					'''
+					(The star pattern scrolls in an endless pattern...)
+					(You're filled with the power of tessellation.)
+					'''
 				DisplayName: TV World
 			}
 
@@ -45,7 +49,7 @@ Mods: {
 			}
 
 			Lantern: {
-				Tooltip: ""
+				Tooltip: Around here, you learn to find ways to pass the time... ... or go mad like everyone else.
 				DisplayName: Lantern
 			}
 
@@ -66,7 +70,7 @@ Mods: {
 
 			Dialtone: {
 				DisplayName: Dialtone
-				Tooltip: ""
+				Tooltip: KRIS!!! YOU [Little Sponge]! I KNEW YOU'D COME HERE [[On A Saturday Night]]!
 			}
 
 			GirlNextDoor: {
@@ -81,32 +85,51 @@ Mods: {
 
 			BigShot: {
 				DisplayName: BIG SHOT
-				Tooltip: ""
+				Tooltip:
+					'''
+					* WOW!!!
+					* I'M SO [Proud] OF YOU, I COULD [Killed] YOU!
+					* [Heaven], are you WATCHING?
+					* IT'S TIME TO MAKE A VERY [Specil] DEAL...
+					'''
 			}
 
 			BlackKnife: {
 				DisplayName: Black Knife
-				Tooltip: ""
+				Tooltip: Suddenly, the north wind blew fiercely.
 			}
 
 			FieldOfHopesAndDreams: {
 				DisplayName: Field af Hopes and Dreams
-				Tooltip: ""
+				Tooltip:
+					'''
+					With the door closed behind you, your adventure will truly begin...
+					The power of adventure shines within you.
+					'''
 			}
 
 			GardenOfHopesAndDreams: {
 				DisplayName: Garden of Hopes and Dreams
-				Tooltip: ""
+				Tooltip:
+					'''
+					(The fragrance of familiar days.)
+					(An old power returns to you.)
+					'''
 			}
 
 			HammerOfJustice: {
 				DisplayName: Hammer of Justice
-				Tooltip: ""
+				Tooltip:
+					'''
+					* The bell's ringin' now. Seems we've reached the final rounds.
+					* So... how do you think it all ends?
+					* No, how do you want it to end?
+					'''
 			}
 
 			TheWorldRevolving: {
 				DisplayName: The World Revolving
-				Tooltip: ""
+				Tooltip: CHAOS, CHAOS, CATCH ME IF YOU CAN!
 			}
 		}
 	}
