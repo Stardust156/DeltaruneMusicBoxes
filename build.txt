@@ -4,4 +4,4 @@ hideCode = false
 hideResources = false
 includeSource = true
 buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, Old\*
-version = 1.4
+version = 1.5.0
