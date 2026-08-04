@@ -19,6 +19,16 @@ Current Songs
 - Hammer of Justice
 - Garden of Hopes and Dreams
 - Field of Hopes and Dreams
+- Cutie Mew Mew Magic
+- Guardian
+- Flower Man
+- Welcome to the Green Room
+- Quiet Glade
+- Fireplace
+- The Second Sanctuary
+- The Third Sanctuary
+- Scarlet Forest
+- Neverending Night
 
 Create an issue or add a comment at the steam workshop for any songs you want added.
 

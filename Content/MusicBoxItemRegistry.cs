@@ -1,5 +1,6 @@
 ﻿
 using DeltaruneMusicBoxes.Content.Tiles;
+using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -24,26 +25,54 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 		new Ingredient(ItemID.Glass),
 		new Ingredient(ItemID.Sofa)
 	]);
+	public class Guardian() : MusicBoxItemBase<Guardian, GuardianTile>([
+		new Ingredient(ItemID.Diamond,2),
+		new Ingredient(ItemID.BlackDye,2),
+		new Ingredient(ItemID.LightsBane)
+	]){
+		protected override Color tooltipColor => Color.Black;
+	}
+	public class NeverendingNight() : MusicBoxItemBase<NeverendingNight, NeverendingNightTile>([
+		new Ingredient(ItemID.Diamond),
+		new Ingredient(ItemID.BlackDye,2),
+		new Ingredient(ItemID.Glass),
+		new Ingredient(ItemID.BlueStainedGlass)
+	]);
 
 	public class BeforeTheStory() : MusicBoxItemBase<BeforeTheStory, BeforeTheStoryTile>(ItemID.IronShortsword);
-	public class BigShot() : MusicBoxItemBase<BigShot, BigShotTile>(ItemID.Topaz);
+	public class BigShot() : MusicBoxItemBase<BigShot, BigShotTile>(ItemID.Topaz){
+		protected override Color tooltipColor => Color.Yellow;
+	}
 	public class CastleFunk() : MusicBoxItemBase<CastleFunk, CastleFunkTile>(ItemID.Teacup);
 	public class DarkSanctuary() : MusicBoxItemBase<DarkSanctuary, DarkSanctuaryTile>(ItemID.MulticoloredStainedGlass);
 	public class Dialtone() : MusicBoxItemBase<Dialtone, DialtoneTile>(ItemID.Wire);
 	public class FieldOfHopesAndDreams() : MusicBoxItemBase<FieldOfHopesAndDreams, FieldOfHopesAndDreamsTile>(ItemID.Acorn);
-	public class HammerOfJustice() : MusicBoxItemBase<HammerOfJustice, HammerOfJusticeTile>(ItemID.Emerald);
+	public class HammerOfJustice() : MusicBoxItemBase<HammerOfJustice, HammerOfJusticeTile>(ItemID.Emerald){
+		protected override Color tooltipColor => Color.DarkSeaGreen;
+	}
 	public class Lantern() : MusicBoxItemBase<Lantern, LanternTile>(ItemID.Silk);
 	public class MyCastleTown() : MusicBoxItemBase<MyCastleTown, MyCastleTownTile>(ItemID.GrayBrick);
-	public class TheWorldRevolving() : MusicBoxItemBase<TheWorldRevolving, TheWorldRevolvingTile>(ItemID.Sapphire);
+	public class TheWorldRevolving() : MusicBoxItemBase<TheWorldRevolving, TheWorldRevolvingTile>(ItemID.Sapphire){
+		protected override Color tooltipColor => Color.RoyalBlue;
+	}
 	public class GardenOfHopesAndDreams() : MusicBoxItemBase<GardenOfHopesAndDreams, GardenOfHopesAndDreamsTile>(ItemID.PinkDye, ItemID.Acorn);
 	public class GlowingSnow() : MusicBoxItemBase<GlowingSnow, GlowingSnowTile>(ItemID.Wire, ItemID.SnowBlock);
 	public class QuietAutumn() : MusicBoxItemBase<QuietAutumn, QuietAutumnTile>(ItemID.MonsterLasagna, ItemID.Acorn);
 	public class TVWorld() : MusicBoxItemBase<TVWorld, TVWorldTile>(ItemID.Wire, ItemID.GoldOre);
-
-
+	public class FlowerMan() : MusicBoxItemBase<FlowerMan, FlowerManTile>(ItemID.Daybloom);
+	public class TheThirdSanctuary() : MusicBoxItemBase<TheThirdSanctuary, TheThirdSanctuaryTile>(ItemID.BlueStainedGlass);
+	public class TheSecondSanctuary() : MusicBoxItemBase<TheSecondSanctuary, TheSecondSanctuaryTile>(ItemID.PurpleStainedGlass);
+	public class QuietGlade() : MusicBoxItemBase<QuietGlade, QuietGladeTile>(ItemID.Blinkroot);
+	public class ScarletForest() : MusicBoxItemBase<ScarletForest, ScarletForestTile>(ItemID.RedDye, ItemID.Acorn);
+	public class WelcomeToTheGreenRoom() : MusicBoxItemBase<WelcomeToTheGreenRoom, WelcomeToTheGreenRoomTile>(ItemID.GreenDye, ItemID.TVHeadMask);
+	public class CutieMewMewMagic() : MusicBoxItemBase<CutieMewMewMagic, CutieMewMewMagicTile>(ItemID.PinkDye, ItemID.LicenseCat, ItemID.TargetDummy) {
+		protected override Color tooltipColor => Color.Pink;
+	}
+	public class Fireplace() : MusicBoxItemBase<Fireplace, FireplaceTile>(ItemID.Campfire, ItemID.Book);
 
 	public class BlackKnife() : MusicBoxItemBase<BlackKnife, BlackKnifeTile>([])
 	{
+		protected override Color tooltipColor => Color.Black;
 
 		/// <summary>
 		/// Black knife uses a conditional recipe based on whether or not MagicStorage is active
@@ -83,4 +112,22 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 			}
 		}
 	}
+	public class TFlowerMan() : MusicBoxItemBase<TFlowerMan, TFlowerManTile>([])
+	{
+
+		/// <summary>
+		/// TGD uses a conditional recipe based on whether or not Thorium and Calamity are active
+		/// </summary>
+		public override void AddRecipes() {
+			if (ModLoader.TryGetMod("CalamityMod", out Mod calamity)
+				&& calamity.TryFind("AuricBar", out ModItem auricbar)) {
+				Recipe recipe = CreateRecipe();
+				recipe.AddIngredient(auricbar);
+				recipe.AddIngredient<FlowerMan>();
+				recipe.AddTile(CraftingItemID);
+				recipe.Register();
+			}
+		}
+	}
+
 }

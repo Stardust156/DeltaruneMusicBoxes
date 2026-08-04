@@ -11,22 +11,21 @@ Mods: {
 		Items: {
 			MyCastleTown: {
 				// DisplayName: My Castle Town
-				// Tooltip: ""
-			}
-
-			SanctuaryOne: {
-				// DisplayName: Sanctuary One
-				// Tooltip: ""
+				// Tooltip: (You are filled with the power of friendship-based architecture.)
 			}
 
 			CastleFunk: {
 				// DisplayName: Castle Funk
-				// Tooltip: ""
+				// Tooltip: (You are filled with the power of conspicuously normal music.)
 			}
 
 			DarkSanctuary: {
 				// DisplayName: Dark Sanctuary
-				// Tooltip: ""
+				/* Tooltip:
+					'''
+					(The scent of glass and incense.)
+					(A certain power steels within you.)
+					''' */
 			}
 
 			TVWorld: {
@@ -39,12 +38,12 @@ Mods: {
 			}
 
 			YouCanAlwaysComeHome: {
-				// Tooltip: ""
+				// Tooltip: * Welcome home, honey!
 				// DisplayName: You Can Always Come Home
 			}
 
 			BeforeTheStory: {
-				// Tooltip: ""
+				// Tooltip: Please select a file.
 				// DisplayName: Before the Story
 			}
 
@@ -55,17 +54,29 @@ Mods: {
 
 			QuietAutumn: {
 				// DisplayName: Quiet Autumn
-				// Tooltip: ""
+				/* Tooltip:
+					'''
+					* Greetings, gentleclowns.
+					* May we interest you in a Lancer cookie?
+					''' */
 			}
 
 			AnotherDayInHometown: {
 				// DisplayName: Another Day In Hometown
-				// Tooltip: ""
+				/* Tooltip:
+					'''
+					* ... ugh, I'm gonna get hungry waiting around.
+					* Kris, got any snacks?
+					''' */
 			}
 
 			ATownCalledHometown: {
 				// DisplayName: A Town Called Hometown
-				// Tooltip: ""
+				/* Tooltip:
+					'''
+					(You could barely see it. A patch of sunlight that shouldn't be there.)
+					(It felt different in your hand. And you knew what it was.)
+					''' */
 			}
 
 			Dialtone: {
@@ -75,12 +86,12 @@ Mods: {
 
 			GirlNextDoor: {
 				// DisplayName: Girl Next Door
-				// Tooltip: ""
+				// Tooltip: * Umm.. s-sorry to bother you, but, umm, I...
 			}
 
 			GlowingSnow: {
 				// DisplayName: Glowing Snow
-				// Tooltip: ""
+				// Tooltip: * (It's a door with a PARENTAL LOCK system to prevent the viewing of R-RATED MOVIES.)
 			}
 
 			BigShot: {
@@ -130,6 +141,89 @@ Mods: {
 			TheWorldRevolving: {
 				// DisplayName: The World Revolving
 				// Tooltip: CHAOS, CHAOS, CATCH ME IF YOU CAN!
+			}
+
+			CutieMewMewMagic: {
+				// DisplayName: Cutie Mew Mew Magic
+				/* Tooltip:
+					'''
+					I... I didn't want you to be anyone else's
+					I only wanted you to be mine! To be ME!
+					Because I HATE me!
+					And If I became something I loved...
+					Wouldn't that FIX it!?
+					''' */
+			}
+
+			Fireplace: {
+				// DisplayName: Fireplace
+				/* Tooltip:
+					'''
+					(The hearth glows brightly, lighting up the mural above it...)
+					(... You are filled with the power of checkable murals.)
+					''' */
+			}
+
+			FlowerMan: {
+				// DisplayName: Flower Man
+				// Tooltip: HERE I COME SANFRANDISCO!
+			}
+
+			Guardian: {
+				// DisplayName: Guardian
+				// Tooltip: * The darkness gives a long gaze, which slithered like a snake.
+			}
+
+			NeverendingNight: {
+				// DisplayName: Neverending Night
+				/* Tooltip:
+					'''
+					* ...This stupid prophecy?
+					* Like something like that would happen.
+					''' */
+			}
+
+			QuietGlade: {
+				// DisplayName: Quiet Glade
+				// Tooltip: ""
+			}
+
+			ScarletForest: {
+				// DisplayName: Scarlet Forest
+				/* Tooltip:
+					'''
+					The blocky foliage grows thick above your head...
+					The power of the forest shines within you.
+					''' */
+			}
+
+			TFlowerMan: {
+				// DisplayName: Flower Man(???)
+				// Tooltip: HERE I COME SANFRANCISCO!
+			}
+
+			TGD: {
+				// DisplayName: The Great Despair
+				// Tooltip: It's December 31, 1999. Let's SAY GOODBYE to the OLD YEAR with a track you all know and love from GLOBAL sensation On-lyne!
+			}
+
+			TheSecondSanctuary: {
+				// DisplayName: The Second Sanctuary
+				// Tooltip: * Concentrate on what I want, and...
+			}
+
+			TheThirdSanctuary: {
+				// DisplayName: The Third Sanctuary
+				// Tooltip: * It's 2202!
+			}
+
+			WelcomeToTheGreenRoom: {
+				// DisplayName: Welcome to the Green Room
+				/* Tooltip:
+					'''
+					(Stars ripple on the walls like soft music.)
+					(You're filled with the power of relaxation.)
+					''' */
 			}
 		}
 	}

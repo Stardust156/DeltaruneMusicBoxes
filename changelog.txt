@@ -1,4 +1,17 @@
 v1.5
++ Add Cutie Mew Mew Magic
++ Add Guardian
++ Add Flower Man
++ Add Welcome to the Green Room
++ Add Quiet Glade
++ Add Fireplace
++ Add The Second Sanctuary
++ Add The Third Sanctuary
++ Add Scarlet Forest
++ Add Neverending Night
++ Add Tooltips for all boxes
++ Add Some silly songs (Calamity + Thorium required to craft)
+- Remove Highlight images
 - Remove ExampleMod files
 
 v1.4.1

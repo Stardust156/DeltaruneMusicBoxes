@@ -23,5 +23,16 @@ namespace DeltaruneMusicBoxes.Content.Tiles
 	public class BlackKnifeTile : MusicBoxTileBase<BlackKnife>;
 	public class BeforeTheStoryTile : MusicBoxTileBase<BeforeTheStory>;
 	public class ATownCalledHometownTile : MusicBoxTileBase<ATownCalledHometown>;
-
+	public class TFlowerManTile : MusicBoxTileBase<TFlowerMan>;
+	public class CutieMewMewMagicTile : MusicBoxTileBase<CutieMewMewMagic>;
+	public class FireplaceTile : MusicBoxTileBase<Fireplace>;
+	public class FlowerManTile : MusicBoxTileBase<FlowerMan>;
+	public class GuardianTile : MusicBoxTileBase<Guardian>;
+	public class QuietGladeTile : MusicBoxTileBase<QuietGlade>;
+	public class ScarletForestTile : MusicBoxTileBase<ScarletForest>;
+	public class TGDTile : MusicBoxTileBase<TGD>;
+	public class TheSecondSanctuaryTile : MusicBoxTileBase<TheSecondSanctuary>;
+	public class TheThirdSanctuaryTile : MusicBoxTileBase<TheThirdSanctuary>;
+	public class WelcomeToTheGreenRoomTile : MusicBoxTileBase<WelcomeToTheGreenRoom>;
+	public class NeverendingNightTile : MusicBoxTileBase<NeverendingNight>;
 }

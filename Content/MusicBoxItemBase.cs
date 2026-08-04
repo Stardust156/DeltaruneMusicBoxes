@@ -36,7 +36,7 @@ namespace DeltaruneMusicBoxes
 		/// </summary>
 		public override string Texture => $"{Mod.Name}/Assets/Items/{Name}";
 
-		private static Color tooltipColor = Color.DarkGray;
+		protected virtual Color tooltipColor => Color.DarkGray;
 		public override void ModifyTooltips(List<TooltipLine> tooltips) {
 			base.ModifyTooltips(tooltips);
 
