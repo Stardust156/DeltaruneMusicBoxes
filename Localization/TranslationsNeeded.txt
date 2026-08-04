@@ -1,3 +1,3 @@
-en-US, 61/61, 100%, missing 0
-ru-RU, 0/61, 0%, missing 61
-zh-Hans, 0/61, 0%, missing 61
+en-US, 62/62, 100%, missing 0
+ru-RU, 0/62, 0%, missing 62
+zh-Hans, 0/62, 0%, missing 62

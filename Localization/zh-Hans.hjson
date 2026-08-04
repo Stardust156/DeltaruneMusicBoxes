@@ -185,7 +185,11 @@ Mods: {
 
 			QuietGlade: {
 				// DisplayName: Quiet Glade
-				// Tooltip: ""
+				/* Tooltip:
+					'''
+					(Far above, the crack below a door shines like a forbidden star.)
+					(But, you know you will not return that way.)
+					''' */
 			}
 
 			ScarletForest: {
