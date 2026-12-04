@@ -62,10 +62,10 @@ namespace DeltaruneMusicBoxes.Content.Items.Placeable
 		protected override Color tooltipColor => Color.Yellow;
 	}
 	public class CastleFunk() : MusicBoxItemBase<CastleFunk, CastleFunkTile>(ItemID.Teacup);
-	public class ACybersWorld() : MusicBoxItemBase<ACybersWorld, ACybersWorldTile>(ItemID.Teacup);
-	public class TVTime() : MusicBoxItemBase<TVTime, TVTimeTile>(ItemID.Teacup);
-	public class RunningSky() : MusicBoxItemBase<RunningSky, RunningSkyTile>(ItemID.Teacup);
-	public class SunsetOfSevenSuns() : MusicBoxItemBase<SunsetOfSevenSuns, SunsetOfSevenSunsTile>(ItemID.Teacup);
+	public class ACybersWorld() : MusicBoxItemBase<ACybersWorld, ACybersWorldTile>(ItemID.Wire,ItemID.Mouse);
+	public class TVTime() : MusicBoxItemBase<TVTime, TVTimeTile>(ItemID.TVHeadPants,ItemID.TVHeadSuit,ItemID.TVHeadMask);
+	public class RunningSky() : MusicBoxItemBase<RunningSky, RunningSkyTile>(ItemID.Sunflower,ItemID.Moonglow,ItemID.Waterleaf,ItemID.Deathweed,ItemID.Fireblossom,ItemID.Daybloom,ItemID.Shiverthorn);
+	public class SunsetOfSevenSuns() : MusicBoxItemBase<SunsetOfSevenSuns, SunsetOfSevenSunsTile>(ItemID.Sunflower);
 	public class DarkSanctuary() : MusicBoxItemBase<DarkSanctuary, DarkSanctuaryTile>(ItemID.MulticoloredStainedGlass);
 	public class Dialtone() : MusicBoxItemBase<Dialtone, DialtoneTile>(ItemID.Wire);
 	public class FieldOfHopesAndDreams() : MusicBoxItemBase<FieldOfHopesAndDreams, FieldOfHopesAndDreamsTile>(ItemID.Acorn);

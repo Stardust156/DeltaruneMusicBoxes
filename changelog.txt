@@ -1,3 +1,13 @@
+v1.6
++ Add Man
++ Add Egg room
++ Add Sunset of Seven Suns
++ Add Another Him
++ Add It's TV Time
++ Add A Cyber's World
++ Add Running Sky
+~ Changed texture for garden of hopes and dreams for clarity
+
 v1.5
 + Add Cutie Mew Mew Magic
 + Add Guardian

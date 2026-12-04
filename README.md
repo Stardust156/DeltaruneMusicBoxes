@@ -29,6 +29,13 @@ Current Songs
 - The Third Sanctuary
 - Scarlet Forest
 - Neverending Night
+- Man
+- Egg room
+- Sunset of Seven Suns
+- Another Him
+- It's TV Time
+- A Cyber's World
+- Running Sky
 
 Create an issue or add a comment at the steam workshop for any songs you want added.
 

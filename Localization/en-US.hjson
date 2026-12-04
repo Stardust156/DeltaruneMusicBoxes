@@ -231,50 +231,61 @@ Mods: {
 			}
 
 			TVTime: {
-				Tooltip: *I would punish you, but you look so pathetic and hungry!
-				*Here! Take two TV dinners and call me in the morning!
 				DisplayName: It's TV Time
+				Tooltip:
+					'''
+					* I would punish you, but you look so pathetic and hungry! 
+					* Here! Take two TV dinners and call me in the morning!
+					'''
 			}
 
 			SunsetOfSevenSuns: {
-				Tooltip: 
-				...
-				(Flower Castle looms in the distance, breathing a black pillar into the sky...)
-				(You are filled with the power of usually going to Castles.)
-				...
-
 				DisplayName: Sunset of Seven Suns
+				Tooltip:
+					'''
+					(Flower Castle looms in the distance, breathing a black pillar into the sky...)
+					(You are filled with the power of usually going to Castles.)
+					'''
 			}
 
 			RunningSky: {
-				Tooltip: *If you're for real, I'll be at the TOP OF CASTLE!
 				DisplayName: Running Sky
+				Tooltip: * If you're for real, I'll be at the TOP OF CASTLE!
 			}
 
 			Man: {
-				Tooltip: * (Well, there is a man here.)
-				*(He offered you something.)
 				DisplayName: Man
+				Tooltip:
+					'''
+					* (Well, there is a man here.)
+					* (He offered you something.)
+					'''
 			}
 
 			EggRoom5: {
-				Tooltip: *(The man nodded vigorously.)
-				*(He pointed into the distance.)
 				DisplayName: Egg Room
+				Tooltip:
+					'''
+					* (The man nodded vigorously.)
+					* (He pointed into the distance.)
+					'''
 			}
 
 			AnotherHim: {
-				Tooltip: Are you there?
-				Are we connected?
+				Tooltip:
+					'''
+					Are you there?
+					Are we connected?
+					'''
 				DisplayName: Another Him
 			}
 
 			ACybersWorld: {
-				Tooltip: 
-				...
-				(A green field extends before you... And, in the distance, a city shines brightly.)
-				(You are filled with the power of a new adventure.)
-				...
+				Tooltip:
+					'''
+					(A green field extends before you... And, in the distance, a city shines brightly.)
+					(You are filled with the power of a new adventure.)
+					'''
 				DisplayName: A Cyber's World
 			}
 		}
