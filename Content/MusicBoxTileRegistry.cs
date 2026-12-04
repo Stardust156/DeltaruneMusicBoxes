@@ -35,4 +35,11 @@ namespace DeltaruneMusicBoxes.Content.Tiles
 	public class TheThirdSanctuaryTile : MusicBoxTileBase<TheThirdSanctuary>;
 	public class WelcomeToTheGreenRoomTile : MusicBoxTileBase<WelcomeToTheGreenRoom>;
 	public class NeverendingNightTile : MusicBoxTileBase<NeverendingNight>;
+	public class ManTile : MusicBoxTileBase<Man>;
+	public class EggRoom5Tile : MusicBoxTileBase<EggRoom5>;
+	public class TVTimeTile : MusicBoxTileBase<TVTime>;
+	public class SunsetOfSevenSunsTile : MusicBoxTileBase<SunsetOfSevenSuns>;
+	public class RunningSkyTile : MusicBoxTileBase<RunningSky>;
+	public class AnotherHimTile : MusicBoxTileBase<AnotherHim>;
+	public class ACybersWorldTile : MusicBoxTileBase<ACybersWorld>;
 }
